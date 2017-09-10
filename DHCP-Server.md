@@ -8,7 +8,7 @@ docker run --net=host oznu/dns-ad-blocker
 
 Create a file called `dhcp.conf` in the `/config` folder that contains:
 
-```
+```shell
 # Enable this if docker is not running with cap NET_ADMIN
 dhcp-broadcast 
 
